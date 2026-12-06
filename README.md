@@ -1,4 +1,5 @@
-<img width="1254" height="1254" alt="emblem_A" src="https://github.com/user-attachments/assets/423ff57e-7b71-410d-900d-34640128cad2" />
+<img width="1254" height="1254" alt="ffa92dfc-6f5f-4782-981e-2cda48e83de1" src="https://github.com/user-attachments/assets/2404084c-ff7b-4569-b7e3-ad50b927d49c" />
+
 
 <h1 align="center">
    Rosen Ritter — The Knights of the Roses 
